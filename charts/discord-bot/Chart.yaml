@@ -13,8 +13,8 @@ maintainers:
 sources:
   - https://github.com/xxczaki/discord-bot/tree/main/deploy/chart
 type: application
-version: 0.35.88
-appVersion: "f34916c13777c918f7b1631b983af09a47b6e936"
+version: 0.35.89
+appVersion: "35f0f0c14152bc316ca074c33e6df9bf7e77b916"
 dependencies:
   - name: redis
     version: ~28.3.16
