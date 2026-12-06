@@ -13,11 +13,11 @@ maintainers:
 sources:
   - https://github.com/xxczaki/discord-bot/tree/main/deploy/chart
 type: application
-version: 0.35.104
-appVersion: "848e6aaa6013bb8a8978cd714b0aa93d934d8dc0"
+version: 0.35.105
+appVersion: "aa2c2019082459667e57369b6ef33d1cfc8d37ef"
 dependencies:
   - name: redis
-    version: ~28.3.17
+    version: ~28.3.18
     repository: https://charts.bitnami.com/bitnami
 annotations:
   artifacthub.io/category: streaming-messaging
