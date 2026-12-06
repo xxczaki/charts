@@ -1,6 +1,6 @@
 # discord-bot
 
-![Version: 0.35.105](https://img.shields.io/badge/Version-0.35.105-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: aa2c2019082459667e57369b6ef33d1cfc8d37ef](https://img.shields.io/badge/AppVersion-aa2c2019082459667e57369b6ef33d1cfc8d37ef-informational?style=flat-square)
+![Version: 0.35.106](https://img.shields.io/badge/Version-0.35.106-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2c48e80019c136c84b24f4c7e2377cf9f7e0a481](https://img.shields.io/badge/AppVersion-2c48e80019c136c84b24f4c7e2377cf9f7e0a481-informational?style=flat-square)
 
 🎵 Music bot for my private Discord server, powered by discord-player
 
@@ -57,7 +57,7 @@
 
 | Key | Type | Default | Description |
 |-----|------|---------|-------------|
-| image | object | `{"pullPolicy":"Always","repository":"ghcr.io/xxczaki/discord-bot","tag":"aa2c2019082459667e57369b6ef33d1cfc8d37ef"}` | General configuration of the Redis instance used for query caching and storing usage statistics |
+| image | object | `{"pullPolicy":"Always","repository":"ghcr.io/xxczaki/discord-bot","tag":"2c48e80019c136c84b24f4c7e2377cf9f7e0a481"}` | General configuration of the Redis instance used for query caching and storing usage statistics |
 | livenessProbe | object | `{"initialDelaySeconds":10,"periodSeconds":10,"tcpSocket":{"port":8000}}` | Liveness probe used for the bot Pod |
 | readinessProbe | object | `{"initialDelaySeconds":10,"periodSeconds":10,"tcpSocket":{"port":8000}}` | Readiness probe used for the bot Pod |
 | resources | object | `{"limits":{"cpu":"400m","memory":"512Mi"},"requests":{"cpu":"100m","memory":"128Mi"}}` | Resource limits used for the bot Pod |
