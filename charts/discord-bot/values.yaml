@@ -81,7 +81,7 @@ redis:
 image:
   repository: ghcr.io/xxczaki/discord-bot
   pullPolicy: Always
-  tag: "66d1778ace0a87ab9eb4d4756216864121e3152b"
+  tag: "047c8d5f8bb1ad918b78175fe729bf0aa104985f"
 # -- Security context used for the bot Pod
 securityContext:
   allowPrivilegeEscalation: false
