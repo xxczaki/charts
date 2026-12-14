@@ -32,10 +32,11 @@ jobs:
         run: git add --all charts
 
       - name: Commit helm-docs changes
-        uses: xxczaki/actions/commit-via-api@2055f70b487aac8d86315ce4eb26028931f60cd6 # v1.0.0
+        uses: xxczaki/actions/commit-via-api@1e384f1ffb77284a4bc09e56dfb3d511ce9a52e1 # v1.1.0
         with:
           token: ${{ github.token }}
           message: update Helm documentation
+          body: "Co-authored-by: Antoni Kępiński <22645979+xxczaki@users.noreply.github.com>"
           sync-checkout: true
 
       - name: Configure Git
