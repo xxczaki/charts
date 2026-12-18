@@ -59,6 +59,8 @@ persistentVolumeClaim:
 # -- Service account used by the bot Pod
 # @section -- Service Account
 serviceAccount:
+  # -- Project a short-lived token for Mistral instead of injecting an API key
+  mistralWorkloadIdentity: false
   create: true
   annotations: {}
   name: ""
@@ -81,7 +83,7 @@ redis:
 image:
   repository: ghcr.io/xxczaki/discord-bot
   pullPolicy: Always
-  tag: "96cb3346014e630206d16aba731bd997fec4c31c"
+  tag: "5110be6d1092f41113174d445ad0253d135fe93b"
 # -- Security context used for the bot Pod
 securityContext:
   allowPrivilegeEscalation: false
