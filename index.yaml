@@ -4,6 +4,33 @@ entries:
   - annotations:
       artifacthub.io/category: streaming-messaging
     apiVersion: v2
+    appVersion: 40a70bf64975c78b10e23d57ac66fb29b8748192
+    created: "2026-12-21T03:52:13.5512483Z"
+    dependencies:
+    - name: redis
+      repository: https://charts.bitnami.com/bitnami
+      version: ~28.3.20
+    description: "\U0001F3B5 Music bot for my private Discord server, powered by discord-player"
+    digest: 90ef52942041d64985d076beb9c6ca3a3976002691d9e43f023a17078dd45e5f
+    home: https://github.com/xxczaki/discord-bot
+    icon: data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%2270%2080%20885%201040%22%3E%3Cpath%20d%3D%22M180.5%201120q-48%200-79.5-30c-21-20-31.5-46.83-31.5-80.5q0-44.5%2024.5-81.75t68.5-60%20102-23.75V174.5l690-94.5v766q0%2088-45%20140.75c-30%2035.17-69.667%2052.75-119%2052.75q-48%200-79.5-30T679.5%20929q0-44.5%2024.5-81.75t68.5-60%20102-23.75V303l-530%2072.5v551c0%2058.667-15%20105.58-45%20140.75s-69.667%2052.75-119%2052.75%22%2F%3E%3C%2Fsvg%3E
+    keywords:
+    - discord-bot
+    - discord-music-bot
+    - discord
+    maintainers:
+    - name: Antoni Kępiński
+      url: https://github.com/xxczaki
+    name: discord-bot
+    sources:
+    - https://github.com/xxczaki/discord-bot/tree/main/deploy/chart
+    type: application
+    urls:
+    - https://github.com/xxczaki/charts/releases/download/discord-bot-0.36.7/discord-bot-0.36.7.tgz
+    version: 0.36.7
+  - annotations:
+      artifacthub.io/category: streaming-messaging
+    apiVersion: v2
     appVersion: 5e5c223f0bfb26d4f89a25e440fbef2f7db885c6
     created: "2026-12-20T23:11:10.551692333Z"
     dependencies:
@@ -40807,4 +40834,4 @@ entries:
     urls:
     - https://github.com/xxczaki/charts/releases/download/discord-bot-0.0.1/discord-bot-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-20T23:11:10.556833214Z"
+generated: "2026-12-21T03:52:13.555535772Z"
